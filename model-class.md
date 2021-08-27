@@ -1,5 +1,5 @@
 
-# class model( )
+# class model ( )
 
 The class to fit the regression models in stage one, predict the stage one results and fit stage two regresison models
 
