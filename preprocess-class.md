@@ -1,12 +1,12 @@
 
-### class preprocess( ):
+# class preprocess( ):
 
 The class to preprocess the input variables of each model group and initiate
 the models properties such as cross-validation and  brute-force searching.
 
 ---
 ---
-#### **Parameters:**
+## **Parameters:**
 
 (\_\_init__ method of preprocess class)
 
@@ -80,7 +80,7 @@ it determines number of folds of the cross-validation.
 ---
 ---
 
-#### **Methods:**
+## **Methods:**
 
 * \_\_init__ (self)
 
