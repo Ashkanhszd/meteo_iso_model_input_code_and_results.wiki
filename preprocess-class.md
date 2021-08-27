@@ -1,5 +1,5 @@
 
-# class preprocess( ):
+# class preprocess( )
 
 The class to preprocess the input variables of each model group and initiate
 the models properties such as cross-validation and  brute-force searching.
