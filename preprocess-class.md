@@ -1,5 +1,5 @@
 
-# class preprocess( )
+# class preprocess ( )
 
 The class to preprocess the input variables of each model group and initiate
 the models properties such as cross-validation and  brute-force searching.
@@ -244,7 +244,7 @@ A list of monthly grouped data. Each element of the list is a dataframe containi
 ---
 ---
 ---
-# preprocess.model_pars()
+# preprocess.model_pars( )
 
 preprocess.model_pars(self,**kwargs):
 
