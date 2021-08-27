@@ -127,7 +127,7 @@ A list of monthly grouped data. Each element of the list is a dataframe containi
 ---
 ---
 ---
-# preprocess.fit( )
+# preprocess.fit ( )
 
 preprocess.fit(self, inp_var, var_name, fields, direc, remove_outliers=True,write_outliers_input=True, year_type="all", inc_zeros_inp_var=False, write_integrated_data=True, q1=0.05, q3=0.95, IQR_inp_var=True, IQR_rat_inp_var=3, mean_mode_inp_var="arithmetic", elnino=None, lanina=None):
 
