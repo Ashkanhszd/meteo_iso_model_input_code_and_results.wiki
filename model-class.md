@@ -1,7 +1,7 @@
 
 # class model ( )
 
-The class to fit the regression models in stage one, predict the stage one results and fit stage two regresison models
+The class to fit the regression models in stage one, predict the stage one results and fit stage two regression models
 
 ---
 ---
@@ -109,3 +109,81 @@ A threshold to just consider models with scores higher than that value. if none,
 **model_selection_report** boolean
 
 True or False, to determine if there is a need to model selection method report
+
+---
+---
+---
+
+
+# model.st1_fit ( )
+
+model.st1_fit (`self,var_cls_list,direc,st1_model_month_list="all",args_dic= { "feature_selection" : "auto" , "vif_threshold" : 5, "vif_selection_pairs":[],"correlation_threshold":0.87,"vif_corr":True,"p_val":0.05}`)
+
+The method to fit regression models to identified preprocess class objects in stage one 
+
+---
+---
+## **Parameters:**
+
+**var_cls_list** list
+
+A list of preprocess class objects to to fit regression models. Regression models will be fitted to each elemnt of the list (a preprocess class object).
+
+---
+**direc** str
+
+Directory of the class
+
+---
+st1_model_month_list str or list of integers default=`"all"`
+
+List of desired months to model in st1
+
+---
+**args_dic** dict default={`"feature_selection":"auto","vif_threshold":5, "vif_selection_pairs":[],"correlation_threshold":0.87,"vif_corr":True,"p_val":0.05}`
+
+A dictionary of parameters that identifies the behaviour of feature selection prior to regressions:    
+    
+* args_dic[`"feature_selection"`] ="manual": Statistical information will be shown to the user, and the desired features will be
+chosen by the user
+
+* args_dic[`"feature_selection"`] ="auto": Feature selection will be done automatically
+
+* args_dic[`"vif_threshold"`] =None: VIF (Variation Inflation Factor) will not be considered as a factor in feature selection
+
+* args_dic[`"vif_threshold"`] = float type: A threshold to identify high VIF values
+
+* args_dic[`"vif_corr"`] = True: If True, use correlation coefficient values to identify multicolinearity in features with high vif value
+
+* args_dic[`"correlation_threshold"`] = 0.87 A threshold to identify high correlation coefficient values
+
+* args_dic[`"vif_selection_pairs"`] = empty list or list of list(s): If empty: feature elimination based on vif will be automatic
+
+if  args_dic[`"vif_selection_pairs"`] =[ [`"a","b"`] ], in case both `"a"` and `"b"` have high vif values and high correlations, the b values will be eliminated
+
+---
+---
+## **Attributes:**
+
+**direc** str
+
+Directory of the class
+
+---
+**st1_model_results_dic** dict
+
+A dictionary consist of st1 model results
+
+---
+**st1_varname_list** list
+
+List of the names of independent variables in st1
+
+---
+**st1_model_month_list** list
+
+List of desired months to model in st1
+
+---
+---
+---
