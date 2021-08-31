@@ -59,7 +59,7 @@ The loaded object
 ---
 ---
 ---
-# Method session.save_session( )
+# Method session.save_session ( )
 
 session.save_session(`direc, name="isocompy_saved_session", *argv`):
 
