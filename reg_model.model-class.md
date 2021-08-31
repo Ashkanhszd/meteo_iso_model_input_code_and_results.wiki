@@ -5,7 +5,7 @@ The class to fit the regression models in stage one, predict the stage one resul
 
 ---
 ---
-## **Methods:**
+## **Methods**
 
 * \_\_init__(self)
 
@@ -21,7 +21,7 @@ The class to fit the regression models in stage one, predict the stage one resul
 
 ---
 ---
-## **Attributes:**
+## **Attributes**
 
 (__init__ method of model class)
 
@@ -115,7 +115,7 @@ True or False, to determine if there is a need to model selection method report
 ---
 
 
-# model.st1_fit ( )
+# Method model.st1_fit ( )
 
 model.st1_fit (`self,var_cls_list,direc,st1_model_month_list="all",args_dic= { "feature_selection" : "auto" , "vif_threshold" : 5, "vif_selection_pairs":[],"correlation_threshold":0.87,"vif_corr":True,"p_val":0.05}`)
 
@@ -123,7 +123,7 @@ The method to fit regression models to identified preprocess class objects in st
 
 ---
 ---
-## **Parameters:**
+## **Parameters**
 
 **var_cls_list** list
 
@@ -163,7 +163,7 @@ if  args_dic[`"vif_selection_pairs"`] =[ [`"a","b"`] ], in case both `"a"` and `
 
 ---
 ---
-## **Attributes:**
+## **Attributes**
 
 **direc** str
 
@@ -187,7 +187,7 @@ List of desired months to model in st1
 ---
 ---
 ---
-# model.st2_fit ( )
+# Method model.st2_fit ( )
 
 model.st2_fit (`self,model_var_dict=None, output_report=True, dependent_model_selection=False, dependent_model_selection_list=None, meteo_coef=8, meteo_intercept=10, selection_method="point_to_point", thresh_meteoline_high_scores=None, model_selection_report=True, args_dic={"feature_selection":"auto", "vif_threshold":5, "vif_selection_pairs":[], 
 "correlation_threshold":0.87, "vif_corr":True,"p_val":0.05}`):
@@ -197,7 +197,7 @@ The method to fit regression models to identified preprocess class objects in st
 ---
 ---
 
-## **Parameters:**
+## **Parameters**
 
 **model_var_dict** None type or dict  default=`None`
 
@@ -281,7 +281,7 @@ if  args_dic[`"vif_selection_pairs"`] =[ [`"a","b"`] ], in case both `"a"` and `
 
 ---
 ---
-## **Attributes:**
+## **Attributes**
 
 **st2_model_results_dic** dict
 
@@ -322,7 +322,7 @@ To determine if there is a need to model selection method report
 ---
 ---
 ---
-# model.choose_estimator_by_meteo_line ( )
+# Method model.choose_estimator_by_meteo_line ( )
 
 
 model.choose_estimator_by_meteo_line( `self, dependent_model_selection_list, selection_method="point_to_point", model_selection_report=True, thresh_meteoline_high_scores=None, meteo_coef=8, meteo_intercept=10` ):
@@ -336,7 +336,7 @@ to see the changes in best regression models based on different criterias.
 ---
 ---
 
-## Parameters:
+## **Parameters**
 
 **dependent_model_selection_list** default=`None`
 
@@ -374,7 +374,7 @@ A threshold to just consider models with scores higher than that value. if none,
 
 ---
 ---
-## Attributes:
+## **Attributes**
 
 **st2_model_results_dic** dict
 
@@ -413,7 +413,7 @@ True or False, to determine if there is a need to model selection method report
 ---
 ---
 ---
-# model.stage2_output_report ( )
+# Method model.stage2_output_report ( )
 
 model.stage2_output_report(self,direc=None):
 
@@ -422,7 +422,7 @@ This method is useful to update st2_fit output files results in case they are ch
 
 ---
 ---
-## Parameters:
+## **Parameters**
 
 **direc** str default=`None`
 
