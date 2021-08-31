@@ -5,7 +5,7 @@ The class to predict the second stage regression models
 ---
 ---
 
-## **Methods:**
+## **Methods**
 
 * \_\_init__ (self)  
 
@@ -13,7 +13,7 @@ The class to predict the second stage regression models
 
 ---
 ---
-## **Attributes:**
+## **Attributes**
 
 **direc** str
 
@@ -42,7 +42,7 @@ List of the months that have stage two regression models
 ---
 ---
 ---
-# evaluation.predict( )
+# Method evaluation.predict( )
 
 evaluation.predict(`self, cls, pred_inputs, stage2_vars_to_predict=None, direc=None, write_to_file=True` )
 
@@ -50,7 +50,7 @@ The method to predict the second stage regression models
 
 ---
 ---
-## **Parameters:**
+## **Parameters**
 
 **cls ** model class
 
@@ -87,7 +87,7 @@ To write the outputs in .xls files, separated by the month
 
 ---
 ---
-## **Attributes:**
+## **Attributes**
 
 **direc** str
 
