@@ -42,7 +42,7 @@ List of the months that have stage two regression models
 ---
 ---
 ---
-# Method evaluation.predict( )
+# Method evaluation.predict ( )
 
 evaluation.predict(`self, cls, pred_inputs, stage2_vars_to_predict=None, direc=None, write_to_file=True` )
 
