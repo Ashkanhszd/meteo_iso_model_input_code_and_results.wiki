@@ -4,7 +4,7 @@ The class to save and load the objects and sessions
 
 ---
 ---
-## **Methods:**
+## **Methods**
 
 * save()
 
@@ -17,15 +17,15 @@ The class to save and load the objects and sessions
 ---
 ---
 ---
-# session.save ( )
+# Method session.save ( )
 
-session.save(self,name="isocompy_saved_object")
+session.save(`self,name="isocompy_saved_object"`)
 
 The method to save an object
 
 ---
 ---
-## **Parameters:**
+## **Parameters**
 
 **name** str default=`"isocompy_saved_object"`
 
@@ -33,7 +33,7 @@ The output name string
 
 ---
 ---
-## **Returns:**
+## **Returns**
 
 **filename** string
 
@@ -42,15 +42,15 @@ Directory of the saved object
 ---
 ---
 ---
-# session.load ( )
+# Method session.load ( )
 
-session.load(direc)
+session.load(`direc`)
 
 The method to load a pkl object. `direc` is the directory of the object to be loaded.
 
 ---
 ---
-## **Returns:**
+## **Returns**
 
 **obj** object
 
@@ -59,15 +59,15 @@ The loaded object
 ---
 ---
 ---
-# session.save_session( )
+# Method session.save_session( )
 
-save_session(direc,name="isocompy_saved_session", *argv):
+session.save_session(`direc, name="isocompy_saved_session", *argv`):
 
 The method to save a session
 
 ---
 ---
-## **Parameters:**
+## **Parameters**
 
 name: str default="isocompy_saved_object"
 
@@ -80,7 +80,7 @@ The objects that wanted to be stored in the session
 
 ---
 ---
-## **Returns:**
+## **Returns**
 
 **filename** string 
 
@@ -89,15 +89,15 @@ Directory of the saved session
 ---
 ---
 ---
-# session.load_session ( )
+# Method session.load_session ( )
 
-session.load_session(dir)
+session.load_session(`dir`)
 
 The method to load a session
 
 ---
 ---
-## **Parameters:**
+## **Parameters**
 
 **\*argv**
 
@@ -105,7 +105,7 @@ The objects that wanted to be stored in the session
 
 ---
 ---
-## **Returns:**
+## **Returns**
 
 Loads the session
 
