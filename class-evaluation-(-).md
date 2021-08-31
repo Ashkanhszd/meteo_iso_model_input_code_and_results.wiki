@@ -22,12 +22,12 @@ directory of the class
 ---
 **monthly_st2_output_list_all_vars** list
 
-list of stage two models outputs, seperated by month
+list of stage two models outputs, separated by month
 
 ---
 **monthly_st2_output_dic_all_vars_df** dict
 
-dictionary of stage two models outputs, seperated by month. key is the month, and value is the output df of that specific month
+dictionary of stage two models outputs, separated by month. key is the month, and value is the output df of that specific month
 
 ---
 **pred_inputs** Pandas Dataframe
@@ -83,7 +83,7 @@ Directory of the class. If `None`, it is the same directory as the model class.
 ---
 **write_to_file ** boolean default=`True`
 
-To write the outputs in .xls files, seperated by the month
+To write the outputs in .xls files, separated by the month
 
 ---
 ---
@@ -96,12 +96,12 @@ directory of the class
 ---
 **monthly_st2_output_list_all_vars** list
 
-list of stage two models outputs, seperated by month
+list of stage two models outputs, separated by month
 
 ---
 **monthly_st2_output_dic_all_vars_df** dict
 
-dictionary of stage two models outputs, seperated by month. key is the month, and value is the output df of that specific month
+dictionary of stage two models outputs, separated by month. key is the month, and value is the output df of that specific month
 
 ---
 **pred_inputs** Pandas Dataframe
