@@ -1,4 +1,4 @@
-# class session ( ):
+# class session ( )
 
 The class to save and load the objects and sessions
 
