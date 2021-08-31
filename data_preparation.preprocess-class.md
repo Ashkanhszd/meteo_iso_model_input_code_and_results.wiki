@@ -6,7 +6,7 @@ the models properties such as cross-validation and  brute-force searching.
 
 ---
 ---
-## **Parameters:**
+## **Parameters**
 
 (\_\_init__ method of preprocess class)
 
@@ -80,7 +80,7 @@ it determines number of folds of the cross-validation.
 ---
 ---
 
-## **Methods:**
+## **Methods**
 
 * \_\_init__ (self)
 
@@ -90,7 +90,7 @@ it determines number of folds of the cross-validation.
 
 ---
 ---
-## **Attributes:**
+## **Attributes**
 
 **model_pars_name_dic** dic
 
@@ -127,7 +127,7 @@ A list of monthly grouped data. Each element of the list is a dataframe containi
 ---
 ---
 ---
-# preprocess.fit ( )
+# Method preprocess.fit ( )
 
 preprocess.fit(self, inp_var, var_name, fields, direc, remove_outliers=True,write_outliers_input=True, year_type="all", inc_zeros_inp_var=False, write_integrated_data=True, q1=0.05, q3=0.95, IQR_inp_var=True, IQR_rat_inp_var=3, mean_mode_inp_var="arithmetic", elnino=None, lanina=None):
 
@@ -136,7 +136,7 @@ The method to preprocess the input data of the models
 
 ---
 ---
-## Parameters:
+## Parameters
 
 **inp_var** Pandas dataframe
 
@@ -225,7 +225,7 @@ List of lanina years
 
 ---
 ---
-## Attributes:
+## **Attributes**
 
 **db_input_args_dics** dic 
 
@@ -244,7 +244,7 @@ A list of monthly grouped data. Each element of the list is a dataframe containi
 ---
 ---
 ---
-# preprocess.model_pars( )
+# Method preprocess.model_pars ( )
 
 preprocess.model_pars(self,**kwargs):
 
