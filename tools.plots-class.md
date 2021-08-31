@@ -4,7 +4,7 @@ The method to generate the model class plots
 
 ---
 ---
-## Methods:
+## **Methods**
 
 * best_estimator_plots ( )
 
@@ -15,7 +15,7 @@ The method to generate the model class plots
 ---
 ---
 ---
-# plots.best_estimator_plots()
+# Method plots.best_estimator_plots ( )
 
 plots.best_estimator_plots( `cls, st1=True, st2=True` )
 
@@ -23,7 +23,7 @@ The method to plot the model class best estimators
 
 ---
 ---
-## **Parameters:**
+## **Parameters**
 
 **st1** boolean default=`True`
 
@@ -37,7 +37,7 @@ Generate plots for stage one regression models of the model class
 ---
 ---
 ---
-# plots.partial_dep_plots( )
+# Method plots.partial_dep_plots ( )
 
 plots. partial_dep_plots(`cls,st1=True,st2=True`)
 
@@ -45,7 +45,7 @@ The method to plot the partial dependency of the features of the model class
 
 ---
 ---
-## **Parameters:**
+## **Parameters**
 
 **st1** boolean default=`True`
 
@@ -59,7 +59,7 @@ Generate plots for stage two regression models of the model class
 ---
 ---
 ---
-# plots.isotopes_meteoline_plot ( )
+# Method plots.isotopes_meteoline_plot ( )
 
 plots.isotopes_meteoline_plot( `ev_class, iso_class, var_list, iso_18=None, iso_2h=None, a=8, b=10, obs_data=False, residplot=False` )
 
@@ -67,7 +67,7 @@ The method to plot the (meteorological) line between  two features (isotopes) th
 
 ---
 ---
-## **Parameters:**
+## **Parameters**
 
 **ev_class** evaluation class
 
