@@ -200,5 +200,3 @@ If minus_to_zero_list is a list of booleans, when it is `True`, replace the minu
 **max_to_hundred_list** none type or list default=`None`
 
 If max_to_hundred_list is a list of booleans, when it is `True`, replace the values more that 100 with 100 for that feature. Usage in features such as relative humidity.
-
-#------------------
